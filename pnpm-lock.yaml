@@ -7,8 +7,9 @@ settings:
 overrides:
   react: ^19.0.0
   react-dom: ^19.0.0
-  react-router: ^7.18.2
-  react-router-dom: ^7.18.2
+  react-router: ^7.18.5
+  react-router-dom: ^7.18.5
+  source-map-js: ^1.2.2
   postcss: ^8.5.18
   nanoid: ^3.3.16
   browserslist: ^4.28.7
@@ -99,8 +100,8 @@ importers:
         specifier: ^19.0.0
         version: 19.2.7(react@19.2.7)
       react-router-dom:
-        specifier: ^7.18.2
-        version: 7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        specifier: ^7.18.5
+        version: 7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
     devDependencies:
       '@tailwindcss/vite':
         specifier: ^4.3.1
@@ -506,8 +507,8 @@ importers:
         specifier: ^19.0.0
         version: 19.2.7(react@19.2.7)
       react-router-dom:
-        specifier: ^7.18.2
-        version: 7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        specifier: ^7.18.5
+        version: 7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       recharts:
         specifier: ^3.9.1
         version: 3.10.0(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react-is@18.3.1)(react@19.2.7)(redux@5.0.1)
@@ -556,7 +557,7 @@ importers:
     dependencies:
       '@yyc3/shell':
         specifier: ^1.1.0
-        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
+        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
       lucide-react:
         specifier: ^0.500
         version: 0.500.0(react@19.2.7)
@@ -572,7 +573,7 @@ importers:
     dependencies:
       '@yyc3/shell':
         specifier: ^1.1.0
-        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
+        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
       lucide-react:
         specifier: ^0.500
         version: 0.500.0(react@19.2.7)
@@ -588,7 +589,7 @@ importers:
     dependencies:
       '@yyc3/shell':
         specifier: ^1.1.0
-        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
+        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
       lucide-react:
         specifier: ^0.500.0
         version: 0.500.0(react@19.2.7)
@@ -631,7 +632,7 @@ importers:
     dependencies:
       '@yyc3/shell':
         specifier: ^1.1.0
-        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
+        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
       lucide-react:
         specifier: ^0.500
         version: 0.500.0(react@19.2.7)
@@ -665,7 +666,7 @@ importers:
     dependencies:
       '@yyc3/shell':
         specifier: ^1.1.0
-        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
+        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
       lucide-react:
         specifier: ^0.500
         version: 0.500.0(react@19.2.7)
@@ -681,7 +682,7 @@ importers:
     dependencies:
       '@yyc3/shell':
         specifier: ^1.1.0
-        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
+        version: 1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)
       lucide-react:
         specifier: ^0.500
         version: 0.500.0(react@19.2.7)
@@ -726,8 +727,8 @@ importers:
         specifier: ^19.0.0
         version: 19.2.7
       react-router-dom:
-        specifier: ^7.18.2
-        version: 7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        specifier: ^7.18.5
+        version: 7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
     devDependencies:
       '@yyc3/plugin-llm':
         specifier: workspace:*
@@ -2308,11 +2309,12 @@ packages:
 
   '@yyc3/shell@1.1.0':
     resolution: {integrity: sha512-MzVhuLQgMimd9mQla23q8JNYcNvCPu6A5K/UyPDor92YH5pfKpJZ/OUVQNzdRNwv8DACKLolrk2sOXOMkOlQPg==}
+    deprecated: peerDependencies 含未发布包 workspace:* 声明——干净目录 npm install 直接失败（Unsupported URL Type）。请升级 1.1.1。
     peerDependencies:
       '@yyc3/plugin-llm': workspace:*
       lucide-react: ^0.500.0
       react: ^19.0.0
-      react-router-dom: ^7.18.2
+      react-router-dom: ^7.18.5
     peerDependenciesMeta:
       '@yyc3/plugin-llm':
         optional: true
@@ -3225,20 +3227,23 @@ packages:
     resolution: {integrity: sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoCel9XBVWPg/TjRj94SkJzUTGfOa4bs7iJvBWtQG0Wq7wnI0syw3EBQ==}
     engines: {node: '>=0.10.0'}
 
-  react-router-dom@7.18.4:
-    resolution: {integrity: sha512-yrfmJHIpDG7taCpqKjT1G5B6q3O2K+RN8/fgNf0lTjCwiPbQ0ei6vXX9ZjQR+7ld8Tr7Z5xmyMnZ8YJrphWQUw==}
+  react-router-dom@7.18.7:
+    resolution: {integrity: sha512-EBWBKV1TjvScebAIvidowN0Bfh9Bg7p54IDBRVJkFXz0wBKTBblDNLxUvCewx/GdzTiC7VWV/MOjWqsLWEMygA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
 
-  react-router@7.18.4:
-    resolution: {integrity: sha512-PUPQcMhMGRAslLcvtlPz/kmzBEWPhLdgLFrL7pLNepBL6dX0lWj4WD2cUYVgYCuT3jxvghYFg81cDTj44DhetQ==}
+  react-router@7.18.7:
+    resolution: {integrity: sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
+      '@types/react': '>=18'
       react: ^19.0.0
       react-dom: ^19.0.0
     peerDependenciesMeta:
+      '@types/react':
+        optional: true
       react-dom:
         optional: true
 
@@ -3340,10 +3345,6 @@ packages:
   slash@3.0.0:
     resolution: {integrity: sha512-g9Q1haeby36OSStwb4ntCGGGaKsaVSjQ68fBxoQcutl5fS1vuY18H3wSt3jFyFtrkx+Kz0V1G85A4MyAdDMi2Q==}
     engines: {node: '>=8'}
-
-  source-map-js@1.2.1:
-    resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
-    engines: {node: '>=0.10.0'}
 
   source-map-js@1.2.4:
     resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
@@ -4552,7 +4553,7 @@ snapshots:
       jiti: 2.7.0
       lightningcss: 1.32.0
       magic-string: 0.30.21
-      source-map-js: 1.2.1
+      source-map-js: 1.2.4
       tailwindcss: 4.3.3
 
   '@tailwindcss/oxide-android-arm64@4.3.3':
@@ -4962,11 +4963,11 @@ snapshots:
 
   '@yyc3/i18n-core@2.4.0': {}
 
-  '@yyc3/shell@1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)':
+  '@yyc3/shell@1.1.0(lucide-react@0.500.0(react@19.2.7))(react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)':
     dependencies:
       lucide-react: 0.500.0(react@19.2.7)
       react: 19.2.7
-      react-router-dom: 7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      react-router-dom: 7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
 
   acorn-jsx@5.3.2(acorn@8.17.0):
     dependencies:
@@ -5090,7 +5091,7 @@ snapshots:
   css-tree@3.2.1:
     dependencies:
       mdn-data: 2.27.1
-      source-map-js: 1.2.1
+      source-map-js: 1.2.4
 
   css.escape@1.5.1: {}
 
@@ -5657,7 +5658,7 @@ snapshots:
     dependencies:
       '@babel/parser': 7.29.8
       '@babel/types': 7.29.8
-      source-map-js: 1.2.1
+      source-map-js: 1.2.4
 
   make-dir@4.0.0:
     dependencies:
@@ -5836,18 +5837,21 @@ snapshots:
 
   react-refresh@0.17.0: {}
 
-  react-router-dom@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-router-dom@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
     dependencies:
       react: 19.2.7
       react-dom: 19.2.7(react@19.2.7)
-      react-router: 7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      react-router: 7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+    transitivePeerDependencies:
+      - '@types/react'
 
-  react-router@7.18.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-router@7.18.7(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
     dependencies:
       cookie: 1.1.1
       react: 19.2.7
       set-cookie-parser: 2.7.2
     optionalDependencies:
+      '@types/react': 19.2.17
       react-dom: 19.2.7(react@19.2.7)
 
   react@19.2.7: {}
@@ -5987,8 +5991,6 @@ snapshots:
   siginfo@2.0.0: {}
 
   slash@3.0.0: {}
-
-  source-map-js@1.2.1: {}
 
   source-map-js@1.2.4: {}
 

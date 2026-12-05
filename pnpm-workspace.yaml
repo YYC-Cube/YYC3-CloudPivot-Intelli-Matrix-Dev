@@ -17,8 +17,10 @@ overrides:
   react: "^19.0.0"
   react-dom: "^19.0.0"
   # 安全: react-router <7.18.2 存在高位漏洞 (patched >=7.18.2)
-  "react-router": "^7.18.2"
-  "react-router-dom": "^7.18.2"
+  "react-router": "^7.18.5"
+  "react-router-dom": "^7.18.5"
+  # 安全: source-map-js <1.2.2 事件循环 DoS (2026-12-05 U3 修复)
+  "source-map-js": "^1.2.2"
   # 安全: 传递依赖已知漏洞修复线 (锁大版本, 防深路径解析破坏)
   postcss: "^8.5.18"
   nanoid: "^3.3.16"

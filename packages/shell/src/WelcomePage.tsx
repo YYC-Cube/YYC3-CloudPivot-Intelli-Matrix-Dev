@@ -93,9 +93,10 @@ export function WelcomePage({ systems, mode = "page", onNavigate, familySummary 
 
         {/* 弹窗模式的关闭按钮 */}
         {mode === "modal" && (
+          /* a11y 修复（2026-12-05 U3 第二处）：文字 0.5 混 0.08 底对比不足 WCAG AA → 0.9 */
           <button onClick={handleDismiss}
             className="mt-4 w-full py-2.5 rounded-xl text-sm transition-all"
-            style={{ background: "rgba(0,212,255,0.08)", border: "1px solid rgba(0,212,255,0.15)", color: "rgba(0,212,255,0.5)" }}>
+            style={{ background: "rgba(0,212,255,0.08)", border: "1px solid rgba(0,212,255,0.3)", color: "rgba(0,212,255,0.9)" }}>
             进入系统 · 下次不再提示
           </button>
         )}

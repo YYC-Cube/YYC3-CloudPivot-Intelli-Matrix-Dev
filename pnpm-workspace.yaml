@@ -17,8 +17,15 @@ overrides:
   react: "^19.0.0"
   react-dom: "^19.0.0"
   # 安全: react-router <7.18.2 存在高位漏洞 (patched >=7.18.2)
-  "react-router": "^7.18.2"
-  "react-router-dom": "^7.18.2"
+  "react-router": "^7.18.5"
+  "react-router-dom": "^7.18.5"
+  # 安全: source-map-js <1.2.2 事件循环 DoS (2026-12-05 U3 修复)
+  "source-map-js": "^1.2.2"
+  # 安全: cross-spawn <7.1.1 命令注入 (eslint dev 链 15 路径, 2026-12-05 U3 修复)
+  # 钉 <8 上界——无上界会解析到 8.x 破坏 CJS require 链 (CL 仓同教训)
+  "cross-spawn@>=7.0.0 <7.1.1": ">=7.1.1 <8"
+  # 安全: zod <4.6.6 (2026-12-05 U3 修复, CL 仓同款范围钉版)
+  "zod@<4.6.6": ">=4.6.6"
   # 安全: 传递依赖已知漏洞修复线 (锁大版本, 防深路径解析破坏)
   postcss: "^8.5.18"
   nanoid: "^3.3.16"
@@ -28,7 +35,8 @@ overrides:
   # brace-expansion: minimatch@10 需 v5 的 expand 导出; >=5.0.12 覆盖全部已知 advisory
   "brace-expansion": ">=5.0.12"
   # undici: 锁 7.x 修复线 (jsdom@29 深路径依赖 7.x 内部结构, 禁止跳 8)
-  undici: "^7.29.1"
+  # 2026-12-05: ^7.29.1 → ^7.30.1 (>=7.18.0 <7.30.1 high advisory)
+  undici: "^7.30.1"
   # tsx: postcss-load-config (tsup/vite 生态) 深路径依赖, 锁修复线
   tsx: "^4.23.13"
   # esbuild 漏洞线在 0.27.x (tsup@8.5.1 直依赖) — 选择器限定;

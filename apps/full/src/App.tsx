@@ -77,7 +77,9 @@ function Dashboard({ cards }: { cards: { id: string; name: string; desc: string;
   return (
     <div className="p-8 text-center" style={{ paddingTop: "8vh" }}>
       <h1 className="text-[#e0f0ff] text-2xl font-bold tracking-wider mb-2">YYC³ Cloud Intelli-Matrix</h1>
-      <p className="text-[rgba(0,212,255,0.3)] text-sm mb-10">7 系统协同 · AI Family 中枢</p>
+      {/* a11y 修复（2026-12-05 U3）：透明度 0.3 混合深底对比 ~2.5:1 不达 WCAG AA（Lighthouse
+          accessibility 0.91<0.95 唯一扣分项 color-contrast）→ 0.75 混合后对比 ~6.4:1 */}
+      <p className="text-[rgba(0,212,255,0.75)] text-sm mb-10">7 系统协同 · AI Family 中枢</p>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-2xl mx-auto">
         {cards.map(c => {
@@ -94,7 +96,7 @@ function Dashboard({ cards }: { cards: { id: string; name: string; desc: string;
         })}
       </div>
 
-      <div className="mt-12 flex justify-center gap-6 text-[rgba(0,212,255,0.15)] text-xs">
+      <div className="mt-12 flex justify-center gap-6 text-[rgba(0,212,255,0.7)] text-xs">
         <span>{FAMILY_PERSONAS.length} 位家人</span><span>·</span>
         <span>7 子系统</span>
       </div>
